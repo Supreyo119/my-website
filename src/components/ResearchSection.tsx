@@ -94,6 +94,18 @@ const ResearchSection = () => {
               <p className="text-muted-foreground text-sm leading-relaxed mb-4">
                 {project.description}
               </p>
+              {project.images && (
+                <div className="grid grid-cols-3 gap-2 mb-4">
+                  {project.images.map((img, idx) => (
+                    <img
+                      key={idx}
+                      src={img}
+                      alt={`${project.title} - image ${idx + 1}`}
+                      className="rounded w-full h-24 object-cover border border-border"
+                    />
+                  ))}
+                </div>
+              )}
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
                   <span
