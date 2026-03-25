@@ -1,5 +1,8 @@
 import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
+import crackDataset from "@/assets/research/crack-dataset.jpg";
+import robotPlatform from "@/assets/research/robot-platform.jpg";
+import crackDetection from "@/assets/research/crack-detection.jpg";
 
 const projects = [
   {
@@ -15,6 +18,7 @@ const projects = [
     description:
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
     status: "Under Review",
+    images: [robotPlatform, crackDataset, crackDetection],
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
@@ -45,7 +49,6 @@ const projects = [
     status: "Under Review",
   },
 ];
-
 const statusColor: Record<string, string> = {
   Completed: "bg-primary/15 text-primary",
   "Under Review": "bg-yellow-500/15 text-yellow-400",
