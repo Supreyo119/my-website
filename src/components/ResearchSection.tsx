@@ -101,7 +101,7 @@ const ResearchSection = () => {
                 {project.description}
               </p>
               {project.images && (
-                <div className="grid grid-cols-3 gap-2 mb-4">
+                <div className={`grid gap-2 mb-4 ${project.images.length <= 3 ? 'grid-cols-3' : 'grid-cols-3 md:grid-cols-5'}`}>
                   {project.images.map((img, idx) => (
                     <img
                       key={idx}
