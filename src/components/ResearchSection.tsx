@@ -3,6 +3,11 @@ import { ExternalLink } from "lucide-react";
 import crackDataset from "@/assets/research/crack-dataset.jpg";
 import robotPlatform from "@/assets/research/robot-platform.jpg";
 import crackDetection from "@/assets/research/crack-detection.jpg";
+import thdSpectrum from "@/assets/research/thd-proposed-spectrum.jpg";
+import thdBlockAbc from "@/assets/research/thd-block-abc.png";
+import thdVoltage from "@/assets/research/thd-voltage.jpg";
+import thdModel from "@/assets/research/thd-proposed-model.png";
+import thdCircuit from "@/assets/research/thd-circuit.png";
 
 const projects = [
   {
@@ -47,6 +52,7 @@ const projects = [
     description:
       "Proposed a novel destructive interference method for total harmonic distortion reduction in seven-level cascaded H-bridge inverters.",
     status: "Under Review",
+    images: [thdModel, thdCircuit, thdVoltage, thdSpectrum, thdBlockAbc],
   },
 ];
 const statusColor: Record<string, string> = {
