@@ -5,18 +5,18 @@ import profilePhoto from "@/assets/profile-photo.jpg";
 const highlights = [
   {
     icon: GraduationCap,
-    title: "Academic Excellence",
-    desc: "B.Sc. & M.Sc. in Electrical and Electronics Engineering with focus on intelligent systems and control theory.",
+    title: "CUET — B.Sc. in EEE",
+    desc: "Chittagong University of Engineering & Technology, 2020–2025. CGPA: 3.57 (3.79 last semester). IELTS 7.0 (C1).",
   },
   {
     icon: Cpu,
     title: "Robotics & Embedded Systems",
-    desc: "Designing and implementing autonomous robotic platforms with real-time sensor fusion and control architectures.",
+    desc: "Self-driving robots, wall-climbing robots for crack detection, soccer robots, and EEG–EMG controlled prosthetic hand design.",
   },
   {
     icon: BrainCircuit,
-    title: "Machine Learning & AI",
-    desc: "Applying deep learning and reinforcement learning to industrial inspection, predictive maintenance, and optimization.",
+    title: "AI/ML & Power Electronics",
+    desc: "Machine learning for EEG analysis, LLM healthcare predictions, perovskite solar cell optimization, and THD reduction in inverters.",
   },
 ];
 
@@ -45,7 +45,7 @@ const AboutSection = () => {
             <div className="w-48 h-48 md:w-56 md:h-56 rounded-xl overflow-hidden border-2 border-primary/20 shadow-lg shadow-primary/10">
               <img
                 src={profilePhoto}
-                alt="Profile photo"
+                alt="Supreyo Chakravorty Pretom"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -58,11 +58,12 @@ const AboutSection = () => {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-muted-foreground leading-relaxed max-w-3xl text-lg"
           >
-            I am a graduate researcher in Electrical and Electronics Engineering with a passion for
-            bridging hardware and intelligence. My work spans the development of robotic systems,
-            AI-based visual inspection pipelines, power electronics optimization, and machine learning
-            models for real-world engineering challenges. I am driven by the goal of creating autonomous,
-            efficient, and reliable systems that push the boundaries of modern engineering.
+            I am Supreyo Chakravorty Pretom, a graduate in Electrical and Electronic Engineering from
+            Chittagong University of Engineering &amp; Technology (CUET). My research spans robotics,
+            AI-driven healthcare systems, perovskite solar cells, and power electronics. I have experience
+            as a Research Assistant at CUET and as a Research Mentor at the Computational Energy Materials
+            &amp; Machine Learning Lab. I am passionate about creating intelligent, efficient systems that
+            solve real-world engineering challenges.
           </motion.p>
         </div>
 

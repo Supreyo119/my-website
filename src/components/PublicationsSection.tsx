@@ -3,24 +3,49 @@ import { FileText } from "lucide-react";
 
 const publications = [
   {
-    title: "Deep Learning-Based Automated Inspection of PCB Solder Joints: A Comparative Study",
-    venue: "IEEE International Conference on Industrial Technology (ICIT), 2024",
-    authors: "A. Researcher, B. Advisor, C. Collaborator",
-    type: "Conference",
+    title: "Alcoholism Detection from Electroencephalogram Using Machine Learning and Deep Learning",
+    authors: "S. C. Pretom, K. Akter, M. H. H. Dipto, M. F. Mia and A. Chowdhury",
+    venue: "ECCE 2025, IEEE",
+    type: "Published",
+    doi: "10.1109/ECCE64574.2025.11013821",
   },
   {
-    title: "Surrogate-Assisted Optimization of Power Converters Using Bayesian Neural Networks",
-    venue: "Journal of Power Electronics, Vol. 23, No. 4, 2024",
-    authors: "A. Researcher, D. Faculty",
-    type: "Journal",
+    title: "LlamaHealth: Assessing LLaMA's Performance in Multi-Class Healthcare Test Result Prediction",
+    authors: "U. Bhattacharjee, T. Roy, S. Pretom, A. Kaium, et al.",
+    venue: "ICERIE 2025",
+    type: "Published",
+    doi: "10.13140/RG.2.2.22632.38406",
   },
   {
-    title: "Sim-to-Real Transfer of Reinforcement Learning Policies for Robotic Manipulation",
-    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2023",
-    authors: "A. Researcher, E. Labmate, B. Advisor",
-    type: "Conference",
+    title: "Design and Implementation of an Ultra-Low-Cost Wall-Climbing Robot for Infrastructure Crack Detection",
+    authors: "M. Modak, S. C. Pretom, S. Tarafdar, and D. Drew",
+    venue: "IEEE/RSJ IROS",
+    type: "Under Review",
+  },
+  {
+    title: "Performance Analysis and Current Matching Optimization of KGeCl3-Based Tandem Solar Cell",
+    authors: "M. A. F. Siddique, R. Talukder, M. A. Ove, S. C. Pretom, and M. A. M. Bhuiyan",
+    venue: "Next Materials",
+    type: "Under Review",
+  },
+  {
+    title: "High-Efficiency Stable Ba3PBr3-Based Lead-Free Perovskite Solar Cells",
+    authors: "F. Karim, R. Talukder, S. C. Pretom, D. Banik, K. M. M. Hassan, and M. H. R. Aslam",
+    venue: "Results in Materials",
+    type: "Under Review",
+  },
+  {
+    title: "A Novel Destructive Interference Method for THD Reduction in Seven-Level Cascaded H-Bridge Inverters",
+    authors: "S. C. Pretom, F. Karim, R. Talukder, and M. H. R. Aslam",
+    venue: "Engineering Reports",
+    type: "Under Review",
   },
 ];
+
+const typeColor: Record<string, string> = {
+  Published: "bg-green-500/15 text-green-400",
+  "Under Review": "bg-yellow-500/15 text-yellow-400",
+};
 
 const PublicationsSection = () => {
   return (
@@ -50,11 +75,25 @@ const PublicationsSection = () => {
                 <FileText size={20} className="text-primary" />
               </div>
               <div>
+                <div className="flex items-center gap-2 mb-2">
+                  <span className={`text-xs font-mono px-2 py-0.5 rounded ${typeColor[pub.type]}`}>
+                    {pub.type}
+                  </span>
+                </div>
                 <h3 className="text-foreground font-medium leading-snug mb-1">{pub.title}</h3>
                 <p className="text-muted-foreground text-sm mb-1">{pub.authors}</p>
-                <p className="text-sm">
-                  <span className="text-primary/80 font-mono text-xs">{pub.type}</span>
-                  <span className="text-muted-foreground ml-2">— {pub.venue}</span>
+                <p className="text-sm text-muted-foreground">
+                  {pub.venue}
+                  {pub.doi && (
+                    <a
+                      href={`https://doi.org/${pub.doi}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ml-2 text-primary hover:underline font-mono text-xs"
+                    >
+                      DOI ↗
+                    </a>
+                  )}
                 </p>
               </div>
             </motion.div>

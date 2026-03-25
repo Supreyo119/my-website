@@ -2,24 +2,28 @@ import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    category: "Programming & Frameworks",
-    skills: ["Python", "C/C++", "MATLAB", "ROS/ROS2", "PyTorch", "TensorFlow", "OpenCV"],
+    category: "Programming",
+    skills: ["Python", "MATLAB"],
   },
   {
-    category: "Robotics & Control",
-    skills: ["SLAM", "Sensor Fusion", "PID/MPC Control", "Motion Planning", "Gazebo", "MuJoCo"],
+    category: "Circuit & Simulation",
+    skills: ["Proteus", "Cadence", "Simulink", "AutoCAD", "ADS"],
   },
   {
-    category: "Machine Learning & AI",
-    skills: ["Deep Learning", "Reinforcement Learning", "Computer Vision", "NLP", "Bayesian Optimization"],
+    category: "Microcontrollers",
+    skills: ["Arduino", "ESP32"],
   },
   {
-    category: "Hardware & Electronics",
-    skills: ["PCB Design", "Power Electronics", "Embedded Systems", "FPGA", "Arduino", "STM32"],
+    category: "Robotics",
+    skills: ["ROS2", "Gazebo"],
   },
   {
-    category: "Tools & Platforms",
-    skills: ["Git", "Docker", "Linux", "LaTeX", "SOLIDWORKS", "Altium Designer"],
+    category: "AI / Machine Learning",
+    skills: ["TensorFlow", "PyTorch", "Scikit-learn"],
+  },
+  {
+    category: "Languages",
+    skills: ["IELTS 7.0 (C1)", "Bangla (Native)", "English (Proficient)"],
   },
 ];
 

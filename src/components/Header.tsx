@@ -27,7 +27,7 @@ const Header = () => {
     >
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
         <a href="#" className="text-lg font-semibold tracking-tight text-foreground">
-          <span className="text-gradient">EE</span>Portfolio
+          <span className="text-gradient">SCP</span>ortfolio
         </a>
 
         <nav className="hidden md:flex items-center gap-8">

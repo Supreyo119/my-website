@@ -18,7 +18,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6 }}
           className="text-primary font-mono text-sm tracking-widest uppercase mb-4"
         >
-          Electrical &amp; Electronics Engineering
+          Electrical &amp; Electronic Engineering
         </motion.p>
 
         <motion.h1
@@ -27,9 +27,9 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.15 }}
           className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-foreground leading-tight"
         >
-          Advancing Intelligent
+          Supreyo Chakravorty
           <br />
-          <span className="text-gradient">Automation & Robotics</span>
+          <span className="text-gradient">Pretom</span>
         </motion.h1>
 
         <motion.p
@@ -38,8 +38,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mt-6 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed"
         >
-          Graduate researcher focused on robotics systems, machine learning,
-          power electronics optimization, and AI-driven inspection technologies.
+          B.Sc. in EEE from CUET · Researcher in Robotics, AI/ML, Power Electronics &amp; Biomedical Engineering
         </motion.p>
 
         <motion.div

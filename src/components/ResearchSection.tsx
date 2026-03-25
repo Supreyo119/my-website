@@ -3,39 +3,53 @@ import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    title: "Autonomous Mobile Robot for Indoor Navigation",
-    tags: ["ROS", "SLAM", "LiDAR", "Path Planning"],
+    title: "Self-Driving Robot using RRT/RRT* with Deep Learning",
+    tags: ["ROS2", "Gazebo", "Deep Learning", "Path Planning"],
     description:
-      "Developed an autonomous mobile robot platform using ROS2 with simultaneous localization and mapping (SLAM) for real-time indoor navigation. Integrated LiDAR and IMU sensor fusion with an Extended Kalman Filter for robust state estimation.",
+      "Developed an autonomous self-driving robot platform utilizing RRT/RRT* algorithms enhanced with deep learning for real-time path planning and obstacle avoidance.",
     status: "Completed",
   },
   {
-    title: "AI-Based Visual Inspection for PCB Defect Detection",
-    tags: ["CNN", "Computer Vision", "YOLOv8", "Python"],
+    title: "Ultra-Low-Cost Wall-Climbing Robot for Crack Detection",
+    tags: ["Robotics", "Computer Vision", "Infrastructure", "IROS"],
     description:
-      "Designed and trained a convolutional neural network pipeline for automated printed circuit board (PCB) defect detection. Achieved 97.3% mAP on a custom dataset using YOLOv8 with transfer learning and data augmentation strategies.",
-    status: "Published",
+      "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
+    status: "Under Review",
   },
   {
-    title: "Power Electronics Converter Optimization using ML",
-    tags: ["MATLAB", "Optimization", "Neural Networks", "Power Systems"],
+    title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
+    tags: ["BME", "EEG", "EMG", "Signal Processing"],
     description:
-      "Applied machine learning-based surrogate models to optimize the efficiency of DC-DC buck converters under varying load conditions. Reduced simulation time by 85% compared to traditional finite element methods.",
+      "Designing a prosthetic hand controlled via hybrid EEG and EMG signals, combining brain-computer interface and muscle activity for intuitive control.",
     status: "In Progress",
   },
   {
-    title: "Reinforcement Learning for Robotic Arm Control",
-    tags: ["RL", "PyTorch", "Simulation", "MuJoCo"],
+    title: "AI-Driven Syndemic Management for University Students",
+    tags: ["Reinforcement Learning", "Healthcare", "AI"],
     description:
-      "Implemented deep reinforcement learning algorithms (PPO, SAC) for 6-DOF robotic arm manipulation tasks in MuJoCo simulation. Achieved successful pick-and-place with 94% success rate in sim-to-real transfer.",
-    status: "Completed",
+      "Building an intelligent health intervention system using reinforcement learning for syndemic management among university students.",
+    status: "In Progress",
+  },
+  {
+    title: "Perovskite Solar Cell Optimization",
+    tags: ["MATLAB", "Solar Cells", "Simulation", "Materials"],
+    description:
+      "Performance analysis and optimization of KGeCl3-based tandem and Ba3PBr3-based lead-free perovskite solar cells for high-efficiency energy conversion.",
+    status: "Under Review",
+  },
+  {
+    title: "THD Reduction in Cascaded H-Bridge Inverters",
+    tags: ["Power Electronics", "MATLAB", "Inverters"],
+    description:
+      "Proposed a novel destructive interference method for total harmonic distortion reduction in seven-level cascaded H-bridge inverters.",
+    status: "Under Review",
   },
 ];
 
 const statusColor: Record<string, string> = {
   Completed: "bg-primary/15 text-primary",
-  Published: "bg-green-500/15 text-green-400",
-  "In Progress": "bg-yellow-500/15 text-yellow-400",
+  "Under Review": "bg-yellow-500/15 text-yellow-400",
+  "In Progress": "bg-blue-500/15 text-blue-400",
 };
 
 const ResearchSection = () => {
@@ -49,7 +63,7 @@ const ResearchSection = () => {
           transition={{ duration: 0.5 }}
         >
           <p className="text-primary font-mono text-sm tracking-widest uppercase mb-2">Portfolio</p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12">Research Projects</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12">Research & Projects</h2>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-6">
