@@ -28,9 +28,9 @@ const projects = [
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
-    tags: ["BME", "EEG", "EMG", "Signal Processing"],
+    tags: ["BME", "EEG", "EMG", "Signal Processing", "Research Assistant"],
     description:
-      "Designing a prosthetic hand controlled via hybrid EEG and EMG signals, combining brain-computer interface and muscle activity for intuitive control.",
+      "Research Assistant at CUET EEE Department. Designing a prosthetic hand controlled via hybrid EEG and EMG signals, combining brain-computer interface and muscle activity for intuitive control.",
     status: "In Progress",
     images: [prostheticHand],
   },
