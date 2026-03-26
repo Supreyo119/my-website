@@ -32,6 +32,7 @@ const projects = [
     description:
       "Designing a prosthetic hand controlled via hybrid EEG and EMG signals, combining brain-computer interface and muscle activity for intuitive control.",
     status: "In Progress",
+    images: [prostheticHand],
   },
   {
     title: "AI-Driven Syndemic Management for University Students",
