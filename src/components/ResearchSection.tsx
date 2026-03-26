@@ -8,6 +8,7 @@ import thdBlockAbc from "@/assets/research/thd-block-abc.png";
 import thdVoltage from "@/assets/research/thd-voltage.jpg";
 import thdModel from "@/assets/research/thd-proposed-model.png";
 import thdCircuit from "@/assets/research/thd-circuit.png";
+import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 
 const projects = [
   {
