@@ -3,6 +3,9 @@ import { ExternalLink } from "lucide-react";
 import crackDataset from "@/assets/research/crack-dataset.jpg";
 import robotPlatform from "@/assets/research/robot-platform.jpg";
 import crackDetection from "@/assets/research/crack-detection.jpg";
+import rosSim1 from "@/assets/research/ros-sim-1.jpg";
+import rosSim2 from "@/assets/research/ros-sim-2.png";
+import rosSim3 from "@/assets/research/ros-sim-3.png";
 import robotSimulation from "@/assets/research/robot-simulation.jpg";
 import thdSpectrum from "@/assets/research/thd-proposed-spectrum.jpg";
 import thdBlockAbc from "@/assets/research/thd-block-abc.png";
@@ -12,6 +15,14 @@ import thdCircuit from "@/assets/research/thd-circuit.png";
 import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 
 const projects = [
+  {
+    title: "Wall-Climbing Robot Simulation in ROS2 & Gazebo",
+    tags: ["ROS2", "Gazebo", "Simulation", "URDF", "Robotics"],
+    description:
+      "Developed a wall-climbing robot simulation environment using ROS2 and Gazebo. Built custom URDF models, configured physics properties, and tested locomotion strategies in a virtual environment.",
+    status: "Completed",
+    images: [robotSimulation, rosSim1, rosSim2, rosSim3],
+  },
   {
     title: "Self-Driving Robot using RRT/RRT* with Deep Learning",
     tags: ["ROS2", "Gazebo", "Deep Learning", "Path Planning"],
@@ -25,7 +36,7 @@ const projects = [
     description:
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
     status: "Under Review",
-    images: [robotPlatform, robotSimulation, crackDataset, crackDetection],
+    images: [robotPlatform, crackDataset, crackDetection],
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
