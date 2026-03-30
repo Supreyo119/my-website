@@ -16,6 +16,14 @@ import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 
 const projects = [
   {
+    title: "Wall-Climbing Robot Simulation in ROS2 & Gazebo",
+    tags: ["ROS2", "Gazebo", "Simulation", "URDF", "Robotics"],
+    description:
+      "Developed a wall-climbing robot simulation environment using ROS2 and Gazebo. Built custom URDF models, configured physics properties, and tested locomotion strategies in a virtual environment.",
+    status: "Completed",
+    images: [robotSimulation, rosSim1, rosSim2, rosSim3],
+  },
+  {
     title: "Self-Driving Robot using RRT/RRT* with Deep Learning",
     tags: ["ROS2", "Gazebo", "Deep Learning", "Path Planning"],
     description:
@@ -28,7 +36,7 @@ const projects = [
     description:
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
     status: "Under Review",
-    images: [robotPlatform, robotSimulation, crackDataset, crackDetection],
+    images: [robotPlatform, crackDataset, crackDetection],
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
