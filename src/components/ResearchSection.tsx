@@ -25,7 +25,7 @@ const projects = [
     description:
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
     status: "Under Review",
-    images: [robotPlatform, crackDataset, crackDetection],
+    images: [robotPlatform, robotSimulation, crackDataset, crackDetection],
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
