@@ -3,6 +3,7 @@ import { ExternalLink } from "lucide-react";
 import crackDataset from "@/assets/research/crack-dataset.jpg";
 import robotPlatform from "@/assets/research/robot-platform.jpg";
 import crackDetection from "@/assets/research/crack-detection.jpg";
+import robotSimulation from "@/assets/research/robot-simulation.jpg";
 import thdSpectrum from "@/assets/research/thd-proposed-spectrum.jpg";
 import thdBlockAbc from "@/assets/research/thd-block-abc.png";
 import thdVoltage from "@/assets/research/thd-voltage.jpg";
@@ -24,7 +25,7 @@ const projects = [
     description:
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
     status: "Under Review",
-    images: [robotPlatform, crackDataset, crackDetection],
+    images: [robotPlatform, robotSimulation, crackDataset, crackDetection],
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
