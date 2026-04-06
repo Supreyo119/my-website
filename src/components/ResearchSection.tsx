@@ -18,10 +18,10 @@ import rosAuto2 from "@/assets/research/ros-automation-2.png";
 
 const projects = [
   {
-    title: "ROS2 Robotic Arm Automation & Visualization",
+    title: "Robotics and Automation using ROS2 & RViz",
     tags: ["ROS2", "RViz", "URDF", "Automation", "Robotics"],
     description:
-      "Developed a robotic arm automation project using ROS2 and RViz. Built URDF models, configured joint controllers, and visualized robot kinematics for industrial automation applications.",
+      "Developed robotics and automation simulations using ROS2 and RViz. Built URDF models, configured controllers, and visualized robot kinematics for automation applications.",
     status: "Completed",
     images: [rosAuto1, rosAuto2],
   },
