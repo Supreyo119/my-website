@@ -23,10 +23,11 @@ const publications = [
     type: "Under Review",
   },
   {
-    title: "Performance Analysis and Current Matching Optimization of KGeCl3-Based Tandem Solar Cell",
+    title: "Performance Analysis and Current Matching Optimization of KGeCl3-Based Tandem Solar Cell Using SCAPS-1D with a Machine Learning Approach",
     authors: "M. A. F. Siddique, R. Talukder, M. A. Ove, S. C. Pretom, and M. A. M. Bhuiyan",
-    venue: "Next Materials",
-    type: "Under Review",
+    venue: "Next Materials (Elsevier)",
+    type: "Published",
+    doi: "10.1016/j.nxmate.2026.101978",
   },
   {
     title: "High-Efficiency Stable Ba3PBr3-Based Lead-Free Perovskite Solar Cells",
