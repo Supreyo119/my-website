@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Cpu, BrainCircuit } from "lucide-react";
+import { GraduationCap, Cpu, BrainCircuit, Languages } from "lucide-react";
 import profilePhoto from "@/assets/profile-photo.jpg";
 
 const highlights = [
