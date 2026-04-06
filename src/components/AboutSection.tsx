@@ -6,7 +6,12 @@ const highlights = [
   {
     icon: GraduationCap,
     title: "CUET — B.Sc. in EEE",
-    desc: "Chittagong University of Engineering & Technology, 2020–2025. CGPA: 3.57 (3.79 last semester). IELTS 7.0 (C1).",
+    desc: "Chittagong University of Engineering & Technology, 2020–2025. CGPA: 3.57 (3.79 last semester).",
+  },
+  {
+    icon: Languages,
+    title: "IELTS Academic — Band 7.0 (C1)",
+    desc: "Listening: 8.0 · Reading: 7.5 · Writing: 6.0 · Speaking: 6.0. Test Date: January 30, 2026.",
   },
   {
     icon: Cpu,
