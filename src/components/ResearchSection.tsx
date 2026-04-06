@@ -13,8 +13,18 @@ import thdVoltage from "@/assets/research/thd-voltage.jpg";
 import thdModel from "@/assets/research/thd-proposed-model.png";
 import thdCircuit from "@/assets/research/thd-circuit.png";
 import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
+import rosAuto1 from "@/assets/research/ros-automation-1.png";
+import rosAuto2 from "@/assets/research/ros-automation-2.png";
 
 const projects = [
+  {
+    title: "ROS2 Robotic Arm Automation & Visualization",
+    tags: ["ROS2", "RViz", "URDF", "Automation", "Robotics"],
+    description:
+      "Developed a robotic arm automation project using ROS2 and RViz. Built URDF models, configured joint controllers, and visualized robot kinematics for industrial automation applications.",
+    status: "Completed",
+    images: [rosAuto1, rosAuto2],
+  },
   {
     title: "Wall-Climbing Robot Simulation in ROS2 & Gazebo",
     tags: ["ROS2", "Gazebo", "Simulation", "URDF", "Robotics"],
