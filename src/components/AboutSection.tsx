@@ -72,7 +72,7 @@ const AboutSection = () => {
           </motion.p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {highlights.map((item, i) => (
             <motion.div
               key={item.title}
