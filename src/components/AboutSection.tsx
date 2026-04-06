@@ -1,12 +1,17 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Cpu, BrainCircuit } from "lucide-react";
+import { GraduationCap, Cpu, BrainCircuit, Languages } from "lucide-react";
 import profilePhoto from "@/assets/profile-photo.jpg";
 
 const highlights = [
   {
     icon: GraduationCap,
     title: "CUET — B.Sc. in EEE",
-    desc: "Chittagong University of Engineering & Technology, 2020–2025. CGPA: 3.57 (3.79 last semester). IELTS 7.0 (C1).",
+    desc: "Chittagong University of Engineering & Technology, 2020–2025. CGPA: 3.57 (3.79 last semester).",
+  },
+  {
+    icon: Languages,
+    title: "IELTS Academic — Band 7.0 (C1)",
+    desc: "Listening: 8.0 · Reading: 7.5 · Writing: 6.0 · Speaking: 6.0. Test Date: January 30, 2026.",
   },
   {
     icon: Cpu,
@@ -67,7 +72,7 @@ const AboutSection = () => {
           </motion.p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {highlights.map((item, i) => (
             <motion.div
               key={item.title}
