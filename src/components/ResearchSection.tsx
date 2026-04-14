@@ -64,6 +64,34 @@ const projects = [
     status: "In Progress",
   },
   {
+    title: "Driver Vigilance Assist Goggles",
+    tags: ["IR Sensor", "Embedded Systems", "Safety"],
+    description:
+      "Designed driver vigilance assist goggles using IR sensors to detect drowsiness and alert the driver in real-time.",
+    status: "Completed",
+  },
+  {
+    title: "IoT-Enabled Deep Learning for Food Quality Monitoring",
+    tags: ["IoT", "Deep Learning", "Monitoring"],
+    description:
+      "Developed an IoT-enabled deep learning framework for real-time food quality monitoring and prediction.",
+    status: "Completed",
+  },
+  {
+    title: "Electrical Service Design of Canteen",
+    tags: ["Electrical Design", "AutoCAD", "Load Analysis"],
+    description:
+      "Complete electrical service design including earthing, load calculation, and budgeting for a canteen facility.",
+    status: "Completed",
+  },
+  {
+    title: "Microstrip Antenna & Transmission Line Simulation",
+    tags: ["ADS", "Antenna", "RF Engineering"],
+    description:
+      "Designed microstrip antennas and performed transmission line simulations for RF applications.",
+    status: "Completed",
+  },
+  {
     title: "Perovskite Solar Cell Optimization",
     tags: ["MATLAB", "Solar Cells", "Simulation", "Materials"],
     description:
