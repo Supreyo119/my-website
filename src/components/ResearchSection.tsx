@@ -119,9 +119,9 @@ const projects = [
   },
 ];
 const statusColor: Record<string, string> = {
-  Completed: "bg-primary/15 text-primary",
-  "Under Review": "bg-yellow-500/15 text-yellow-400",
-  "In Progress": "bg-blue-500/15 text-blue-400",
+  Completed: "bg-primary/10 text-primary border border-primary/20",
+  "Under Review": "bg-accent/10 text-accent border border-accent/30",
+  "In Progress": "bg-secondary text-secondary-foreground border border-border",
 };
 
 const ResearchSection = () => {
