@@ -48,6 +48,7 @@ const projects = [
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
     status: "Under Review",
     images: [robotPlatform, crackDataset, crackDetection],
+    link: "https://github.com/Supreyo119/Wall-Climbing-Robot",
   },
   {
     title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
