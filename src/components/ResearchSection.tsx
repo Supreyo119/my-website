@@ -152,7 +152,7 @@ const ResearchSection = () => {
                 <span className={`text-xs font-mono px-2 py-1 rounded ${statusColor[project.status]}`}>
                   {project.status}
                 </span>
-                {project.link ? (
+                {project.link && (
                   <a
                     href={project.link}
                     target="_blank"
@@ -164,11 +164,6 @@ const ResearchSection = () => {
                       className="text-muted-foreground group-hover:text-primary transition-colors"
                     />
                   </a>
-                ) : (
-                  <ExternalLink
-                    size={16}
-                    className="text-muted-foreground group-hover:text-primary transition-colors"
-                  />
                 )}
               </div>
               <h3 className="text-foreground font-semibold text-lg mb-3 leading-snug">
