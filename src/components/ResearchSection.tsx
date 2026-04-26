@@ -119,9 +119,9 @@ const projects = [
   },
 ];
 const statusColor: Record<string, string> = {
-  Completed: "bg-primary/15 text-primary",
-  "Under Review": "bg-yellow-500/15 text-yellow-400",
-  "In Progress": "bg-blue-500/15 text-blue-400",
+  Completed: "bg-primary/10 text-primary border border-primary/20",
+  "Under Review": "bg-accent/10 text-accent border border-accent/30",
+  "In Progress": "bg-secondary text-secondary-foreground border border-border",
 };
 
 const ResearchSection = () => {
@@ -146,7 +146,7 @@ const ResearchSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 * i }}
-              className="glass rounded-lg p-6 group hover:border-primary/30 transition-all duration-300"
+              className="glass rounded-lg p-6 group hover:border-primary/40 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
             >
               <div className="flex items-start justify-between mb-3">
                 <span className={`text-xs font-mono px-2 py-1 rounded ${statusColor[project.status]}`}>
@@ -158,11 +158,9 @@ const ResearchSection = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Open ${project.title} repository`}
+                    className="inline-flex items-center justify-center w-8 h-8 rounded-md bg-secondary text-primary hover:bg-primary hover:text-primary-foreground transition-colors focus:outline-none focus:ring-2 focus:ring-ring"
                   >
-                    <ExternalLink
-                      size={16}
-                      className="text-muted-foreground group-hover:text-primary transition-colors"
-                    />
+                    <ExternalLink size={16} />
                   </a>
                 )}
               </div>
