@@ -101,6 +101,14 @@ const projects = [
     status: "Under Review",
   },
   {
+    title: "Machine Learning on Current Matching for Tandem Solar Cells",
+    tags: ["Machine Learning", "SCAPS-1D", "Solar Cells", "Python"],
+    description:
+      "Machine learning framework for current matching optimization in KGeCl3-based tandem solar cells, integrating SCAPS-1D simulation data with predictive ML models.",
+    status: "Completed",
+    link: "https://github.com/Supreyo119/Machine-_learning_on_currentmatching",
+  },
+  {
     title: "THD Reduction in Cascaded H-Bridge Inverters",
     tags: ["Power Electronics", "MATLAB", "Inverters"],
     description:
