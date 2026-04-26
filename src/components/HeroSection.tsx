@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, Github } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
@@ -58,6 +58,16 @@ const HeroSection = () => {
             className="px-6 py-3 rounded-md border border-border text-foreground hover:bg-secondary transition-colors"
           >
             Get in Touch
+          </a>
+          <a
+            href="https://github.com/Supreyo119"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-border text-foreground hover:bg-secondary hover:border-primary/40 transition-colors"
+          >
+            <Github size={18} />
+            GitHub
           </a>
         </motion.div>
       </div>
