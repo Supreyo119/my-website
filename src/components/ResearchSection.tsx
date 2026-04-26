@@ -32,6 +32,7 @@ const projects = [
       "Developed a wall-climbing robot simulation environment using ROS2 and Gazebo. Built custom URDF models, configured physics properties, and tested locomotion strategies in a virtual environment.",
     status: "Completed",
     images: [robotSimulation, rosSim1, rosSim2, rosSim3],
+    link: "https://github.com/Supreyo119/WALL_CLIMBING_ROBOT_URDF_ROS2",
   },
   {
     title: "Self-Driving Robot using RRT/RRT* with Deep Learning",
