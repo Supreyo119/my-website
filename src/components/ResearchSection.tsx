@@ -129,7 +129,7 @@ const ResearchSection = () => {
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-6">
-          {projects.map((project, i) => (
+          {projects.map((project: any, i) => (
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 20 }}
@@ -142,10 +142,24 @@ const ResearchSection = () => {
                 <span className={`text-xs font-mono px-2 py-1 rounded ${statusColor[project.status]}`}>
                   {project.status}
                 </span>
-                <ExternalLink
-                  size={16}
-                  className="text-muted-foreground group-hover:text-primary transition-colors"
-                />
+                {project.link ? (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Open ${project.title} repository`}
+                  >
+                    <ExternalLink
+                      size={16}
+                      className="text-muted-foreground group-hover:text-primary transition-colors"
+                    />
+                  </a>
+                ) : (
+                  <ExternalLink
+                    size={16}
+                    className="text-muted-foreground group-hover:text-primary transition-colors"
+                  />
+                )}
               </div>
               <h3 className="text-foreground font-semibold text-lg mb-3 leading-snug">
                 {project.title}
