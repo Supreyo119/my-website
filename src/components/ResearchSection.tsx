@@ -24,6 +24,7 @@ const projects = [
       "Developed robotics and automation simulations using ROS2 and RViz. Built URDF models, configured controllers, and visualized robot kinematics for automation applications.",
     status: "Completed",
     images: [rosAuto1, rosAuto2],
+    link: "https://github.com/Supreyo119/Autonmous_differential_drive_Robot_-ongoing-ros2",
   },
   {
     title: "Wall-Climbing Robot Simulation in ROS2 & Gazebo",
