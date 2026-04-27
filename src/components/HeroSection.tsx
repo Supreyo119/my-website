@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowDown, Github } from "lucide-react";
+import { ArrowDown, Github, Linkedin, GraduationCap } from "lucide-react";
 import heroBg from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
@@ -68,6 +68,26 @@ const HeroSection = () => {
           >
             <Github size={18} />
             GitHub
+          </a>
+          <a
+            href="https://scholar.google.com/citations?user=r5NXCQoAAAAJ&hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Google Scholar profile"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-border text-foreground hover:bg-secondary hover:border-primary/40 transition-colors"
+          >
+            <GraduationCap size={18} />
+            Scholar
+          </a>
+          <a
+            href="https://www.linkedin.com/home?originalSubdomain=bd"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-md border border-border text-foreground hover:bg-secondary hover:border-primary/40 transition-colors"
+          >
+            <Linkedin size={18} />
+            LinkedIn
           </a>
         </motion.div>
       </div>
