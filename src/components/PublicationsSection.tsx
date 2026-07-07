@@ -30,10 +30,11 @@ const publications = [
     doi: "10.1016/j.nxmate.2026.101978",
   },
   {
-    title: "High-Efficiency Stable Ba3PBr3-Based Lead-Free Perovskite Solar Cells",
-    authors: "F. Karim, R. Talukder, S. C. Pretom, D. Banik, K. M. M. Hassan, and M. H. R. Aslam",
-    venue: "Results in Materials",
-    type: "Under Review",
+    title: "High-Efficiency Stable Ba3PBr3-Based Lead-Free Perovskite Solar Cells: Insights from DFT and SCAPS-1D Modeling",
+    authors: "R. Talukder, F. Karim, S. C. Pretom, D. Banik, K. M. M. Hassan, and M. H. R. Aslam",
+    venue: "Results in Materials (Elsevier)",
+    type: "Published",
+    doi: "10.1016/j.rinma.2026.101000",
   },
   {
     title: "A Novel Destructive Interference Method for THD Reduction in Seven-Level Cascaded H-Bridge Inverters",
