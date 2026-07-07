@@ -20,7 +20,7 @@ const publications = [
     title: "Design and Implementation of an Ultra-Low-Cost Wall-Climbing Robot for Infrastructure Crack Detection",
     authors: "M. Modak, S. C. Pretom, S. Tarafdar, and D. Drew",
     venue: "IEEE/RSJ IROS",
-    type: "Under Review",
+    type: "Accepted",
   },
   {
     title: "Performance Analysis and Current Matching Optimization of KGeCl3-Based Tandem Solar Cell Using SCAPS-1D with a Machine Learning Approach",
@@ -45,6 +45,7 @@ const publications = [
 
 const typeColor: Record<string, string> = {
   Published: "bg-green-500/15 text-green-400",
+  Accepted: "bg-blue-500/15 text-blue-400",
   "Under Review": "bg-yellow-500/15 text-yellow-400",
 };
 

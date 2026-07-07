@@ -46,8 +46,8 @@ const projects = [
     title: "Ultra-Low-Cost Wall-Climbing Robot for Crack Detection",
     tags: ["Robotics", "Computer Vision", "Infrastructure", "IROS"],
     description:
-      "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Submitted to IEEE/RSJ IROS for peer review.",
-    status: "Under Review",
+      "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Accepted at IEEE/RSJ IROS.",
+    status: "Accepted",
     images: [robotPlatform, crackDataset, crackDetection],
     link: "https://github.com/Supreyo119/Wall-Climbing-Robot",
   },
@@ -120,6 +120,7 @@ const projects = [
 ];
 const statusColor: Record<string, string> = {
   Completed: "bg-primary/10 text-primary border border-primary/20",
+  Accepted: "bg-blue-500/10 text-blue-500 border border-blue-500/30",
   "Under Review": "bg-accent/10 text-accent border border-accent/30",
   "In Progress": "bg-secondary text-secondary-foreground border border-border",
 };
