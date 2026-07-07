@@ -99,7 +99,7 @@ const projects = [
     tags: ["MATLAB", "Solar Cells", "Simulation", "Materials"],
     description:
       "Performance analysis and optimization of KGeCl3-based tandem and Ba3PBr3-based lead-free perovskite solar cells for high-efficiency energy conversion.",
-    status: "Under Review",
+    status: "Completed",
   },
   {
     title: "Machine Learning on Current Matching for Tandem Solar Cells",
