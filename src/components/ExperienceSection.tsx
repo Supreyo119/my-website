@@ -4,6 +4,11 @@ import { Briefcase, Award, BookOpen, Users } from "lucide-react";
 const experiences = [
   {
     icon: Briefcase,
+    title: "Lecturer — Department of EEE",
+    description: "Teaching and academic responsibilities in the Electrical and Electronic Engineering department.",
+  },
+  {
+    icon: Briefcase,
     title: "Internee — Bangladesh Telecommunication Company Limited (BTCL)",
     description: "Introduction to telecom network infrastructure and database systems.",
   },

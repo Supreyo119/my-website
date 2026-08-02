@@ -40,7 +40,7 @@ const publications = [
     title: "A Novel Destructive Interference Method for THD Reduction in Seven-Level Cascaded H-Bridge Inverters",
     authors: "S. C. Pretom, F. Karim, R. Talukder, and M. H. R. Aslam",
     venue: "Engineering Reports",
-    type: "Under Review",
+    type: "Accepted",
   },
 ];
 
