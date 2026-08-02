@@ -113,8 +113,8 @@ const projects = [
     title: "THD Reduction in Cascaded H-Bridge Inverters",
     tags: ["Power Electronics", "MATLAB", "Inverters"],
     description:
-      "Proposed a novel destructive interference method for total harmonic distortion reduction in seven-level cascaded H-bridge inverters.",
-    status: "Under Review",
+      "Proposed a novel destructive interference method for total harmonic distortion reduction in seven-level cascaded H-bridge inverters. Accepted in Engineering Reports.",
+    status: "Accepted",
     images: [thdModel, thdCircuit, thdVoltage, thdSpectrum, thdBlockAbc],
   },
 ];
