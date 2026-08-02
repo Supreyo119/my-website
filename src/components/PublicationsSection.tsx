@@ -42,6 +42,13 @@ const publications = [
     venue: "Engineering Reports",
     type: "Accepted",
   },
+  {
+    title: "Modeling and Simulation of a Seven-Level Inverter with a Novel Harmonic Reduction Strategy",
+    authors: "S. C. Pretom, et al.",
+    venue: "IET",
+    type: "Published",
+    doi: "10.1049/PBPO1120e",
+  },
 ];
 
 const typeColor: Record<string, string> = {

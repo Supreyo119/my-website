@@ -4,8 +4,8 @@ import { Briefcase, Award, BookOpen, Users } from "lucide-react";
 const experiences = [
   {
     icon: Briefcase,
-    title: "Lecturer — Department of EEE",
-    description: "Teaching and academic responsibilities in the Electrical and Electronic Engineering department.",
+    title: "Lecturer — Department of EEE, University of Global Village (UGV)",
+    description: "July 14, 2025 – Present · Teaching and academic responsibilities in the Electrical and Electronic Engineering department.",
   },
   {
     icon: Briefcase,
