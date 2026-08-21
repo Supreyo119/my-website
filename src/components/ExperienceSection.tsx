@@ -5,7 +5,7 @@ const experiences = [
   {
     icon: Briefcase,
     title: "Lecturer — Department of EEE, University of Global Village (UGV)",
-    description: "July 14, 2025 – Present · Teaching and academic responsibilities in the Electrical and Electronic Engineering department.",
+    description: "July 14, 2025 – Present · Delivering lectures, preparing course materials, evaluating assessments, and guiding undergraduate projects in the Electrical and Electronic Engineering department.",
   },
   {
     icon: Briefcase,
