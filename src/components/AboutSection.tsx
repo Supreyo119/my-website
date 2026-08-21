@@ -10,8 +10,8 @@ const highlights = [
   },
   {
     icon: Languages,
-    title: "IELTS Academic — Band 7.0 (C1)",
-    desc: "Listening: 8.0 · Reading: 7.5 · Writing: 6.0 · Speaking: 6.0. Test Date: January 30, 2026.",
+    title: "IELTS & GRE Scores",
+    desc: "IELTS Academic Band 7.0 (L 8.0 · R 7.5 · W 6.0 · S 6.0). GRE General: 314 (Q 170 · V 144 · AWA 3.0).",
   },
   {
     icon: Cpu,
