@@ -49,12 +49,19 @@ const publications = [
     type: "Published",
     doi: "10.1049/PBPO1120e",
   },
+  {
+    title: "Hybrid EEG–EMG Controlled Prosthetic Hand",
+    authors: "S. C. Pretom, et al.",
+    venue: "Research in progress, CUET EEE Department",
+    type: "In Progress",
+  },
 ];
 
 const typeColor: Record<string, string> = {
   Published: "bg-green-500/15 text-green-400",
   Accepted: "bg-blue-500/15 text-blue-400",
   "Under Review": "bg-yellow-500/15 text-yellow-400",
+  "In Progress": "bg-orange-500/15 text-orange-400",
 };
 
 const PublicationsSection = () => {
