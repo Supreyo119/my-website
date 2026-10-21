@@ -58,10 +58,10 @@ const publications = [
 ];
 
 const typeColor: Record<string, string> = {
-  Published: "bg-green-500/15 text-green-400",
-  Accepted: "bg-blue-500/15 text-blue-400",
-  "Under Review": "bg-yellow-500/15 text-yellow-400",
-  "In Progress": "bg-orange-500/15 text-orange-400",
+  Published: "bg-green-500/15 text-green-700",
+  Accepted: "bg-blue-500/15 text-blue-700",
+  "Under Review": "bg-yellow-500/15 text-yellow-700",
+  "In Progress": "bg-orange-500/15 text-orange-700",
 };
 
 const PublicationsSection = () => {
