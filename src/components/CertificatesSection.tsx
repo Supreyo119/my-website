@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { BadgeCheck, ExternalLink, ShieldCheck } from "lucide-react";
 import certificateImg from "@/assets/solidworks-certificate.png";
+import matlabImg from "@/assets/matlab-certificate.jpg.asset.json";
 
 const certificates = [
   {
@@ -12,7 +13,15 @@ const certificates = [
       { label: "Digital Badge — Credly", url: "https://www.credly.com/badges/f0b10ad9-e3f5-4b1d-b323-48e42be413cf/public_url" },
       { label: "Credential Verification", url: "https://cv.virtualtester.com/qr/?b=SLDWRKS&i=C-PRK3NDT6Q8" },
     ],
-    image: true,
+    image: certificateImg,
+  },
+  {
+    title: "Engineering Design & Analysis with MATLAB",
+    issuer: "Bangladesh Computer Council (EDGE Project, ICT Division)",
+    description:
+      "80-hour EDGE training on engineering design and numerical analysis with MATLAB, conducted by the Institute of Information and Communication Technology (IICT), Chittagong University of Engineering & Technology. Credential ID: EDGE-DSTS-119-1135-00010 · Issued July 2025.",
+    links: [{ label: "Credential Verification", url: "https://training.edge.gov.bd/certificate-validation" }],
+    image: matlabImg.url,
   },
 ];
 
