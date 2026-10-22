@@ -39,7 +39,7 @@ const CertificatesSection = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-12">Certifications</h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {certificates.map((cert, i) => (
             <motion.div
               key={cert.title}
@@ -62,11 +62,11 @@ const CertificatesSection = () => {
                   href={cert.links[0].url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`Open the Credly digital badge for ${cert.title}`}
+                  aria-label={`Open the credential page for ${cert.title}`}
                   className="block mb-4 rounded-lg overflow-hidden border border-primary/15 hover:border-primary/40 transition-colors"
                 >
                   <img
-                    src={certificateImg}
+                    src={cert.image}
                     alt={`Certificate — ${cert.title}, issued by ${cert.issuer}`}
                     className="w-full h-auto"
                     loading="lazy"
