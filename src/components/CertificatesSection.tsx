@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { BadgeCheck, ExternalLink, ShieldCheck } from "lucide-react";
-import certificateAsset from "@/assets/solidworks-certificate.png.asset.json";
+import certificateImg from "@/assets/solidworks-certificate.png";
 
 const certificates = [
   {
@@ -57,7 +57,7 @@ const CertificatesSection = () => {
                   className="block mb-4 rounded-lg overflow-hidden border border-primary/15 hover:border-primary/40 transition-colors"
                 >
                   <img
-                    src={certificateAsset.url}
+                    src={certificateImg}
                     alt={`Certificate — ${cert.title}, issued by ${cert.issuer}`}
                     className="w-full h-auto"
                     loading="lazy"
