@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { BadgeCheck, ExternalLink, ShieldCheck } from "lucide-react";
 import certificateImg from "@/assets/solidworks-certificate.png";
-import matlabImg from "@/assets/matlab-certificate.jpg.asset.json";
+import matlabImg from "@/assets/matlab-certificate.jpg";
 
 const certificates = [
   {
