@@ -21,7 +21,7 @@ const certificates = [
     description:
       "80-hour EDGE training on engineering design and numerical analysis with MATLAB, conducted by the Institute of Information and Communication Technology (IICT), Chittagong University of Engineering & Technology. Credential ID: EDGE-DSTS-119-1135-00010 · Issued July 2025.",
     links: [{ label: "Credential Verification", url: "https://training.edge.gov.bd/certificate-validation" }],
-    image: matlabImg.url,
+    image: matlabImg,
   },
 ];
 
