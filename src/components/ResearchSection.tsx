@@ -15,6 +15,7 @@ import thdCircuit from "@/assets/research/thd-circuit.png";
 import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 import rosAuto1 from "@/assets/research/ros-automation-1.png";
 import rosAuto2 from "@/assets/research/ros-automation-2.png";
+import wallClimbVideo from "@/assets/research/wall-climbing-robot.mp4.asset.json";
 
 const projects = [
   {
@@ -49,6 +50,9 @@ const projects = [
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Accepted at IEEE/RSJ IROS.",
     status: "Accepted",
     images: [robotPlatform, crackDataset, crackDetection],
+    videos: [
+      { src: wallClimbVideo.url, label: "Demo video" },
+    ],
     link: "https://github.com/Supreyo119/Wall-Climbing-Robot",
   },
   {
@@ -179,6 +183,21 @@ const ResearchSection = () => {
                       src={img}
                       alt={`${project.title} - image ${idx + 1}`}
                       className="rounded w-full h-24 object-cover border border-border"
+                    />
+                  ))}
+                </div>
+              )}
+              {project.videos && (
+                <div className="grid gap-2 mb-4 sm:grid-cols-2">
+                  {project.videos.map((video, idx) => (
+                    <video
+                      key={idx}
+                      src={video.src}
+                      controls
+                      preload="metadata"
+                      playsInline
+                      aria-label={`${project.title} — ${video.label}`}
+                      className="rounded w-full aspect-video object-cover border border-border bg-background"
                     />
                   ))}
                 </div>
