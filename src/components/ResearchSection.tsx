@@ -51,8 +51,7 @@ const projects = [
     status: "Accepted",
     images: [robotPlatform, crackDataset, crackDetection],
     videos: [
-      { src: wallClimbVideo1.url, label: "Demo video 1" },
-      { src: wallClimbVideo2.url, label: "Demo video 2" },
+      { src: wallClimbVideo.url, label: "Demo video" },
     ],
     link: "https://github.com/Supreyo119/Wall-Climbing-Robot",
   },
