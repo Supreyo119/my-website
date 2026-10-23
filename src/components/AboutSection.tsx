@@ -11,7 +11,7 @@ const highlights = [
   {
     icon: Languages,
     title: "IELTS & GRE Scores",
-    desc: "IELTS Academic Band 7.0 (L 8.0 · R 7.5 · W 6.0 · S 6.0). GRE General: 314 (Q 170 · V 144 · AWA 3.0).",
+    desc: "IELTS Academic Band 7.0 (L 8.0 · R 7.5 · W 6.0 · S 6.0). GRE General: 314 (Q 170 · V 144 · AWA 3.5).",
   },
   {
     icon: Cpu,
