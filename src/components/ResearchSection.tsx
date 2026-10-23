@@ -189,6 +189,21 @@ const ResearchSection = () => {
                   ))}
                 </div>
               )}
+              {project.videos && (
+                <div className="grid gap-2 mb-4 sm:grid-cols-2">
+                  {project.videos.map((video, idx) => (
+                    <video
+                      key={idx}
+                      src={video.src}
+                      controls
+                      preload="metadata"
+                      playsInline
+                      aria-label={`${project.title} — ${video.label}`}
+                      className="rounded w-full aspect-video object-cover border border-border bg-background"
+                    />
+                  ))}
+                </div>
+              )}
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
                   <span
