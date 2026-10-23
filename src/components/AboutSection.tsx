@@ -64,8 +64,7 @@ const AboutSection = () => {
             className="text-muted-foreground leading-relaxed max-w-3xl text-lg"
           >
             I am Supreyo Chakravorty Pretom, a graduate in Electrical and Electronic Engineering from
-            Chittagong University of Engineering &amp; Technology (CUET). My research spans robotics,
-            AI-driven healthcare systems, perovskite solar cells, and power electronics. I have experience
+            Chittagong University of Engineering &amp; Technology (CUET). I have experience
             as a Research Assistant at CUET and as a Research Mentor at the Computational Energy Materials
             &amp; Machine Learning Lab. I am passionate about creating intelligent, efficient systems that
             solve real-world engineering challenges.
