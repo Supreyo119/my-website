@@ -15,6 +15,8 @@ import thdCircuit from "@/assets/research/thd-circuit.png";
 import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 import rosAuto1 from "@/assets/research/ros-automation-1.png";
 import rosAuto2 from "@/assets/research/ros-automation-2.png";
+import wallClimbVideo1 from "@/assets/research/wall-climbing-robot.mp4.asset.json";
+import wallClimbVideo2 from "@/assets/research/wall-climbing-robot-2.mp4.asset.json";
 
 const projects = [
   {
