@@ -51,6 +51,10 @@ const projects = [
       "Designed and implemented a wall-climbing robot for automated infrastructure crack detection. Accepted at IEEE/RSJ IROS.",
     status: "Accepted",
     images: [robotPlatform, crackDataset, crackDetection],
+    videos: [
+      { src: wallClimbVideo1.url, label: "Demo video 1" },
+      { src: wallClimbVideo2.url, label: "Demo video 2" },
+    ],
     link: "https://github.com/Supreyo119/Wall-Climbing-Robot",
   },
   {
