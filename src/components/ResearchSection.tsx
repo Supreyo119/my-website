@@ -6,6 +6,13 @@ import crackDetection from "@/assets/research/crack-detection.jpg";
 import rosSim1 from "@/assets/research/ros-sim-1.jpg";
 import rosSim2 from "@/assets/research/ros-sim-2.png";
 import rosSim3 from "@/assets/research/ros-sim-3.png";
+import foodOverview from "@/assets/research/food-overview.png";
+import foodArchitecture from "@/assets/research/food-architecture.png";
+import foodConnection from "@/assets/research/food-connection.png";
+import foodBoxCircuit from "@/assets/research/food-box-circuit.png";
+import foodMeatFish from "@/assets/research/food-meat-fish.png";
+import foodEgg from "@/assets/research/food-egg.png";
+import foodMlRealtime from "@/assets/research/food-ml-realtime.png";
 import robotSimulation from "@/assets/research/robot-simulation.jpg";
 import thdSpectrum from "@/assets/research/thd-proposed-spectrum.jpg";
 import thdBlockAbc from "@/assets/research/thd-block-abc.png";
@@ -79,10 +86,12 @@ const projects = [
   },
   {
     title: "IoT-Enabled Deep Learning for Food Quality Monitoring",
-    tags: ["IoT", "Deep Learning", "Monitoring"],
+    tags: ["IoT", "Deep Learning", "ESP32", "Monitoring"],
     description:
-      "Developed an IoT-enabled deep learning framework for real-time food quality monitoring and prediction.",
+      "Developed an IoT-enabled deep learning framework for real-time food quality monitoring: ESP32 with gas, pH, temperature and humidity sensors streams data to the cloud, and a web app predicts a spoilage index for meat, fish and eggs.",
     status: "Completed",
+    images: [foodOverview, foodArchitecture, foodConnection, foodBoxCircuit, foodMeatFish, foodEgg, foodMlRealtime],
+    link: "https://github.com/Supreyo119/IOT-based-Food-Monitoring",
   },
   {
     title: "Electrical Service Design of Canteen",
