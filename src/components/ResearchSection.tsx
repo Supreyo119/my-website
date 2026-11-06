@@ -22,6 +22,7 @@ import wallClimbVideo from "@/assets/research/wall-climbing-robot.mp4.asset.json
 import gazeboWallClimbing from "@/assets/research/gazebo-wall-climbing.gif.asset.json";
 import gazeboWallClimbingWide from "@/assets/research/gazebo-wall-climbing-wide-fast.gif.asset.json";
 import wallClimbingSimulation from "@/assets/research/wall-climbing-simulation.gif.asset.json";
+import multiRobots from "@/assets/research/multirobots.gif.asset.json";
 
 const projects = [
   {
@@ -32,6 +33,15 @@ const projects = [
     status: "Completed",
     images: [rosAuto1, rosAuto2],
     link: "https://github.com/Supreyo119/Autonmous_differential_drive_Robot_-ongoing-ros2",
+  },
+  {
+    title: "Multi-Robot Navigation in ROS 2 and Gazebo",
+    tags: ["ROS 2 Jazzy", "Gazebo Harmonic", "Multi-Agent", "A*", "Formation Control", "Deep Q-Learning"],
+    description:
+      "Built a three-robot leader–follower simulation for autonomous navigation and formation control. The leader uses A* path planning with LiDAR and camera sensing, while two followers coordinate around obstacles using reinforcement-learning-based control and ROS 2 communication.",
+    status: "In Progress",
+    images: [multiRobots.url],
+    link: "https://github.com/Supreyo119/Multi_ROBOTS",
   },
   {
     title: "Wall-Climbing Robot Simulation in ROS2 & Gazebo",
