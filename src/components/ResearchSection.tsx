@@ -3,9 +3,6 @@ import { ExternalLink } from "lucide-react";
 import crackDataset from "@/assets/research/crack-dataset.jpg";
 import robotPlatform from "@/assets/research/robot-platform.jpg";
 import crackDetection from "@/assets/research/crack-detection.jpg";
-import rosSim1 from "@/assets/research/ros-sim-1.jpg";
-import rosSim2 from "@/assets/research/ros-sim-2.png";
-import rosSim3 from "@/assets/research/ros-sim-3.png";
 import foodOverview from "@/assets/research/food-overview.png";
 import foodArchitecture from "@/assets/research/food-architecture.png";
 import foodConnection from "@/assets/research/food-connection.png";
@@ -13,7 +10,6 @@ import foodBoxCircuit from "@/assets/research/food-box-circuit.png";
 import foodMeatFish from "@/assets/research/food-meat-fish.png";
 import foodEgg from "@/assets/research/food-egg.png";
 import foodMlRealtime from "@/assets/research/food-ml-realtime.png";
-import robotSimulation from "@/assets/research/robot-simulation.jpg";
 import thdSpectrum from "@/assets/research/thd-proposed-spectrum.jpg";
 import thdBlockAbc from "@/assets/research/thd-block-abc.png";
 import thdVoltage from "@/assets/research/thd-voltage.jpg";
@@ -23,6 +19,9 @@ import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 import rosAuto1 from "@/assets/research/ros-automation-1.png";
 import rosAuto2 from "@/assets/research/ros-automation-2.png";
 import wallClimbVideo from "@/assets/research/wall-climbing-robot.mp4.asset.json";
+import gazeboWallClimbing from "@/assets/research/gazebo-wall-climbing.gif.asset.json";
+import gazeboWallClimbingWide from "@/assets/research/gazebo-wall-climbing-wide-fast.gif.asset.json";
+import wallClimbingSimulation from "@/assets/research/wall-climbing-simulation.gif.asset.json";
 
 const projects = [
   {
@@ -40,8 +39,8 @@ const projects = [
     description:
       "Developed a wall-climbing robot simulation environment using ROS2 and Gazebo. Built custom URDF models, configured physics properties, and tested locomotion strategies in a virtual environment.",
     status: "Completed",
-    images: [robotSimulation, rosSim1, rosSim2, rosSim3],
-    link: "https://github.com/Supreyo119/WALL_CLIMBING_ROBOT_URDF_ROS2",
+    images: [gazeboWallClimbing.url, gazeboWallClimbingWide.url, wallClimbingSimulation.url],
+    link: "https://github.com/Supreyo119/WallClimbingROBOt",
   },
   {
     title: "Self-Driving Robot using RRT/RRT* with Deep Learning",
