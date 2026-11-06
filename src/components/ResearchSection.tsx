@@ -23,6 +23,9 @@ import prostheticHand from "@/assets/research/prosthetic-hand.jpg";
 import rosAuto1 from "@/assets/research/ros-automation-1.png";
 import rosAuto2 from "@/assets/research/ros-automation-2.png";
 import wallClimbVideo from "@/assets/research/wall-climbing-robot.mp4.asset.json";
+import gazeboWallClimbing from "@/assets/research/gazebo-wall-climbing.gif.asset.json";
+import gazeboWallClimbingWide from "@/assets/research/gazebo-wall-climbing-wide-fast.gif.asset.json";
+import wallClimbingSimulation from "@/assets/research/wall-climbing-simulation.gif.asset.json";
 
 const projects = [
   {
@@ -40,8 +43,8 @@ const projects = [
     description:
       "Developed a wall-climbing robot simulation environment using ROS2 and Gazebo. Built custom URDF models, configured physics properties, and tested locomotion strategies in a virtual environment.",
     status: "Completed",
-    images: [robotSimulation, rosSim1, rosSim2, rosSim3],
-    link: "https://github.com/Supreyo119/WALL_CLIMBING_ROBOT_URDF_ROS2",
+    images: [gazeboWallClimbing.url, gazeboWallClimbingWide.url, wallClimbingSimulation.url],
+    link: "https://github.com/Supreyo119/WallClimbingROBOt",
   },
   {
     title: "Self-Driving Robot using RRT/RRT* with Deep Learning",
